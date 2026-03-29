@@ -1,0 +1,3 @@
+[console_scripts]
+malisha-api = app.main:main
+malisha-worker = app.workers.worker:main

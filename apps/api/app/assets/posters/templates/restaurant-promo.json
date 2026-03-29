@@ -1,0 +1,20 @@
+{
+  "template_id": "restaurant-promo",
+  "name": "Restaurant Promo",
+  "canvas": { "width": 1080, "height": 1350, "background": "#FFF6EA" },
+  "safe_margin": 56,
+  "overlay_zones": {
+    "logo_zone": { "x": 0.06, "y": 0.05, "w": 0.24, "h": 0.11, "gravity": "top-left", "padding": 12 },
+    "qr_zone": { "x": 0.06, "y": 0.8, "w": 0.15, "h": 0.15, "gravity": "bottom-left", "padding": 10 }
+  },
+  "zones": {
+    "logo": { "type": "logo", "x": 0.06, "y": 0.05, "w": 0.24, "h": 0.1, "align": "left" },
+    "qr": { "type": "qr", "x": 0.06, "y": 0.8, "w": 0.15, "h": 0.15, "align": "left" },
+    "headline": { "type": "headline", "x": 0.06, "y": 0.19, "w": 0.88, "h": 0.15, "align": "left" },
+    "subheadline": { "type": "subheadline", "x": 0.06, "y": 0.34, "w": 0.75, "h": 0.08, "align": "left" },
+    "hero_image": { "type": "hero_image", "x": 0.06, "y": 0.44, "w": 0.88, "h": 0.3, "align": "center" },
+    "bullets": { "type": "bullets", "x": 0.06, "y": 0.77, "w": 0.58, "h": 0.15, "align": "left" },
+    "cta": { "type": "cta", "x": 0.68, "y": 0.79, "w": 0.26, "h": 0.12, "align": "center" },
+    "footer": { "type": "footer", "x": 0.06, "y": 0.92, "w": 0.88, "h": 0.05, "align": "left" }
+  }
+}

@@ -1,0 +1,17 @@
+node_modules
+.next
+dist
+build
+.env
+.env.*
+__pycache__
+*.pyc
+.venv
+.mypy_cache
+.pytest_cache
+prisma/migrations
+apps/api/.venv
+apps/web/.next
+apps/web/node_modules
+apps/api/.prisma
+storage

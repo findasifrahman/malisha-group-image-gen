@@ -1,0 +1,21 @@
+Metadata-Version: 2.4
+Name: malisha-group-marketing-agent-api
+Version: 0.1.0
+Summary: FastAPI backend for malisha-group-marketing-agent
+Requires-Python: >=3.11
+Requires-Dist: fastapi>=0.115.0
+Requires-Dist: uvicorn[standard]>=0.30.0
+Requires-Dist: pydantic>=2.8.0
+Requires-Dist: pydantic-settings>=2.4.0
+Requires-Dist: sqlmodel>=0.0.22
+Requires-Dist: sqlalchemy[asyncio]>=2.0.30
+Requires-Dist: asyncpg>=0.29.0
+Requires-Dist: redis>=5.0.0
+Requires-Dist: httpx>=0.27.0
+Requires-Dist: python-multipart>=0.0.9
+Requires-Dist: Pillow>=10.4.0
+Requires-Dist: python-pptx>=1.0.2
+Requires-Dist: scrapling
+Requires-Dist: aiofiles>=24.1.0
+Requires-Dist: imageio-ffmpeg>=0.5.1
+Requires-Dist: boto3>=1.35.0

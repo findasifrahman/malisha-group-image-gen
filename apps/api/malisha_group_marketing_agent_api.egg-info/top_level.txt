@@ -1,0 +1,3 @@
+app
+prisma
+storage

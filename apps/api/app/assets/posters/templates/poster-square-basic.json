@@ -1,0 +1,20 @@
+{
+  "template_id": "poster-square-basic",
+  "name": "Poster Square Basic",
+  "canvas": { "width": 1024, "height": 1024, "background": "#F7F7F7" },
+  "safe_margin": 48,
+  "overlay_zones": {
+    "logo_zone": { "x": 0.025, "y": 0.025, "w": 0.14, "h": 0.08, "gravity": "top-left", "padding": 0 },
+    "qr_zone": { "x": 0.028, "y": 0.815, "w": 0.095, "h": 0.095, "gravity": "bottom-left", "padding": 0 }
+  },
+  "zones": {
+    "logo": { "type": "logo", "x": 0.025, "y": 0.025, "w": 0.14, "h": 0.08, "align": "left" },
+    "headline": { "type": "headline", "x": 0.08, "y": 0.10, "w": 0.84, "h": 0.16, "align": "center" },
+    "subheadline": { "type": "subheadline", "x": 0.10, "y": 0.24, "w": 0.80, "h": 0.08, "align": "center" },
+    "hero_image": { "type": "hero_image", "x": 0.04, "y": 0.04, "w": 0.92, "h": 0.82, "align": "center" },
+    "bullets": { "type": "bullets", "x": 0.08, "y": 0.71, "w": 0.60, "h": 0.13, "align": "left" },
+    "cta": { "type": "cta", "x": 0.08, "y": 0.86, "w": 0.34, "h": 0.08, "align": "center" },
+    "qr": { "type": "qr", "x": 0.028, "y": 0.815, "w": 0.095, "h": 0.095, "align": "left" },
+    "footer": { "type": "footer", "x": 0.06, "y": 0.93, "w": 0.88, "h": 0.04, "align": "left" }
+  }
+}
